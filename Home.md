@@ -8,7 +8,7 @@ If you want to contribute, you can follow these steps found here [How To Contrib
 ## Contact me
 **Glenn Lanzer III**
 
-![@TexasBullet26](https://avatars0.githubusercontent.com/Rafase282?&s=128)
+![@TexasBullet26](https://avatars0.githubusercontent.com/TexasBullet26?&s=128)
 
 [Github](https://github.com/TexasBullet26) | [FreeCodeCamp](http://www.freecodecamp.com/#) | [CodePen](http://codepen.io/#/) | [LinkedIn](https://www.linkedin.com/in/#) | [Medium](https://medium.com/@#) |
 [Portfolio](https://TexasBullet26.github.io/) |
